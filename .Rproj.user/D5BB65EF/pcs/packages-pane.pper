@@ -1,0 +1,7 @@
+{
+    "installOptions" : {
+        "installDependencies" : true,
+        "installFromRepository" : false,
+        "libraryPath" : "/home/jsmith@hcrn.hoosiercancer.org/R/x86_64-pc-linux-gnu-library/3.3"
+    }
+}

@@ -1,0 +1,10 @@
+Package: ctcae
+Type: Package
+Title: CTCAE \ MEDDRA Mapping   
+Version: 0.1.0
+Author: Jeff Smith, Hoosier Cancer Research Network
+Maintainer: Jeff Smith <jsmith@hoosiercancer.org>
+Description: Provides dataframes containing CTCAE v4.03 and v5.0 to MEDDRA code mappings
+License: GPL or equivalent license
+Encoding: UTF-8
+LazyData: true
